@@ -9,7 +9,7 @@
 
 【VS+Qt项目开发】[（四）为项目添加Git进行源代码管理](https://blog.csdn.net/lhl1124281072/article/details/80034215)
 
-【VS+Qt项目开发】（五）解决方案与项目模块的属性配置
+【VS+Qt项目开发】[（五）解决方案与项目模块的属性配置](https://blog.csdn.net/lhl1124281072/article/details/80038186)
 
 【VS+Qt项目开发】（六）在项目中使用自定义插件
 
